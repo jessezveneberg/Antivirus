@@ -1,0 +1,88 @@
+﻿<Window x:Class="UkraineAntivirusPro.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Антивірус PRO" Height="600" Width="1000"
+        WindowStartupLocation="CenterScreen" Closing="Window_Closing">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок та статус -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,15">
+            <Image Source="/shield.jpg" Width="32" Height="32" Margin="0,0,10,0"/>
+            <TextBlock Text="Антивірус PRO" FontSize="24" FontWeight="Bold"/>
+            <TextBlock x:Name="StatusText" Margin="20,0,0,0" VerticalAlignment="Center" Foreground="Green" FontWeight="Bold"/>
+        </StackPanel>
+
+        <!-- Панель інструментів -->
+        <TabControl Grid.Row="1" Margin="0,0,0,10">
+            <TabItem Header="Сканування">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Папка:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <TextBox x:Name="DirectoryTextBox" Width="400" Text="C:\"/>
+                    <Button x:Name="BrowseButton" Content="Огляд..." Margin="10,0,0,0" Padding="10,3" Click="BrowseButton_Click"/>
+                    <ComboBox x:Name="ScanTypeComboBox" Margin="10,0,0,0" Width="150" SelectedIndex="0">
+                        <ComboBoxItem Content="Швидке сканування"/>
+                        <ComboBoxItem Content="Повне сканування"/>
+                        <ComboBoxItem Content="Сканування архівів"/>
+                    </ComboBox>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Налаштування">
+                <StackPanel Orientation="Vertical">
+                    <CheckBox x:Name="RealTimeProtectionCheckBox" Content="Захист у реальному часі" Margin="0,5" IsChecked="True"/>
+                    <CheckBox x:Name="AutoUpdateCheckBox" Content="Автоматичне оновлення" Margin="0,5" IsChecked="True"/>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+
+        <!-- Панель кнопок -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,15">
+            <Button x:Name="ScanButton" Content="Сканувати" Width="120" Padding="10,5" Click="ScanButton_Click"/>
+            <Button x:Name="QuarantineButton" Content="Карантин" Width="120" Padding="10,5" Margin="10,0,0,0" Click="QuarantineButton_Click"/>
+            <Button x:Name="UpdateButton" Content="Оновити бази" Width="120" Padding="10,5" Margin="10,0,0,0" Click="UpdateButton_Click"/>
+            <Button x:Name="RealTimeButton" Content="Вимк. моніторинг" Width="150" Padding="10,5" Margin="10,0,0,0" Click="RealTimeButton_Click"/>
+        </StackPanel>
+
+        <!-- Прогрес та результати -->
+        <Grid Grid.Row="3">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <StackPanel Grid.Row="0" Orientation="Horizontal">
+                <ProgressBar x:Name="ScanProgressBar" Height="20" Width="800" Margin="0,0,10,10"/>
+                <TextBlock x:Name="ProgressTextBlock" VerticalAlignment="Center"/>
+            </StackPanel>
+            <TextBox x:Name="ResultsTextBox" Grid.Row="1" IsReadOnly="True" 
+                     VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"
+                     TextWrapping="Wrap" FontFamily="Consolas" FontSize="12"/>
+        </Grid>
+
+        <!-- Моніторинг ресурсів -->
+        <StackPanel Grid.Row="4" Orientation="Horizontal" Margin="0,10,0,10">
+            <TextBlock Text="ЦП: " Width="50" VerticalAlignment="Center"/>
+            <ProgressBar x:Name="CpuProgressBar" Width="100" Height="20" Maximum="100" Margin="5"/>
+            <TextBlock x:Name="CpuUsageText" Width="50" VerticalAlignment="Center" Text="0%"/>
+            <TextBlock Text="ОЗУ: " Width="50" VerticalAlignment="Center"/>
+            <ProgressBar x:Name="RamProgressBar" Width="100" Height="20" Maximum="100" Margin="5"/>
+            <TextBlock x:Name="RamUsageText" Width="50" VerticalAlignment="Center" Text="0%"/>
+        </StackPanel>
+
+        <!-- Статистика -->
+        <StatusBar Grid.Row="5">
+            <StatusBarItem>
+                <TextBlock x:Name="StatsTextBlock" Text="Готовий до роботи"/>
+            </StatusBarItem>
+            <StatusBarItem HorizontalAlignment="Right">
+                <TextBlock x:Name="LastUpdateText" Text="Оновлено: сьогодні"/>
+            </StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Window>

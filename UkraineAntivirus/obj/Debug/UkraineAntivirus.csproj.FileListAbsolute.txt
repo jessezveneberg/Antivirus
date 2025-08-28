@@ -1,0 +1,28 @@
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.csproj.AssemblyReference.cache
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\MainWindow.baml
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\MainWindow.g.cs
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\App.g.cs
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus_MarkupCompile.cache
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.g.resources
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.Properties.Resources.resources
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.csproj.GenerateResource.cache
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.csproj.CoreCompileInputs.cache
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\bin\Debug\UkraineAntivirus.exe.config
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\bin\Debug\UkraineAntivirus.exe
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\bin\Debug\UkraineAntivirus.pdb
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.exe
+C:\Users\alyona\source\repos\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.pdb
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\bin\Debug\UkraineAntivirus.exe.config
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\bin\Debug\UkraineAntivirus.exe
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\bin\Debug\UkraineAntivirus.pdb
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.csproj.AssemblyReference.cache
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\MainWindow.baml
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\MainWindow.g.cs
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\App.g.cs
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus_MarkupCompile.cache
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.g.resources
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.Properties.Resources.resources
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.csproj.GenerateResource.cache
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.csproj.CoreCompileInputs.cache
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.exe
+C:\Users\alyona\Downloads\Telegram Desktop\UkraineAntivirus\UkraineAntivirus\UkraineAntivirus\obj\Debug\UkraineAntivirus.pdb
